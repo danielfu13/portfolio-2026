@@ -496,10 +496,10 @@ const TOOLS = [
 ];
 
 const CONTACT_METHODS = [
-  { lbl: "Email",       val: "hello@alexmercer.dev",        href: "mailto:hello@alexmercer.dev" },
+  { lbl: "Email",       val: "daniel.fu123@hotmail.com",        href: "daniel.fu123@hotmail.com" },
   { lbl: "LinkedIn",    val: "linkedin.com/in/alexmercer",  href: "#" },
-  { lbl: "GitHub",      val: "github.com/alexmercer",       href: "#" },
-  { lbl: "Twitter / X", val: "@alexmercerdev",              href: "#" },
+  { lbl: "GitHub",      val: "https://github.com/danielfu13",       href: "https://github.com/danielfu13" },
+
 ];
 
 /* ─────────────────────────────────────────
@@ -576,7 +576,7 @@ function Nav() {
   const links = ["home", "about", "projects", "skills", "contact"];
   return (
     <nav className={`pf-nav${scrolled ? " scrolled" : ""}`}>
-      <a href="#home" className="pf-nav-logo">Alex<span>.</span></a>
+      <a href="#home" className="pf-nav-logo">Daniel<span>.</span></a>
       <ul className="pf-nav-links">
         {links.map((l) => (
           <li key={l}>
@@ -599,7 +599,7 @@ function Home() {
             Design<br />meets<br /><em>function.</em>
           </h1>
           <p className="pf-sub">
-            I'm Alex Mercer — a full-stack developer &amp; creative technologist crafting digital
+            I'm Daniel Fu — a full-stack developer &amp; creative technologist crafting digital
             experiences that are both beautiful and purposeful.
           </p>
           <div className="pf-home-cta">
@@ -879,8 +879,8 @@ function Contact() {
 function Footer() {
   return (
     <footer className="pf-footer">
-      <div className="pf-f-logo">Alex<span>.</span></div>
-      <div className="pf-f-copy">© 2026 Alex Mercer — All rights reserved</div>
+      <div className="pf-f-logo">Daniel<span>.</span></div>
+      <div className="pf-f-copy">© 2026 Daniel Fu — All rights reserved</div>
       <div className="pf-f-socials">
         {["Twitter", "GitHub", "LinkedIn", "Dribbble"].map((s) => (
           <a key={s} href="#">{s}</a>
